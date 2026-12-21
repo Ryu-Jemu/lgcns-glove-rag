@@ -1,4 +1,4 @@
-# lgcns-glove-rag
+# glove-kbo-rag
 
 - **한 줄 요약**: LG CNS AI 캠프 · 조항·벡터·BM25 하이브리드 검색 기반 KBO 야구 규칙 에이전트
 - **수행 시기 / 형태**: `2026.09` · LG CNS AM Inspire Camp 팀 미니프로젝트
